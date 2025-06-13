@@ -145,7 +145,7 @@ const Hero = () => {
             </div>
           </div>
 
-          {/* Revolutionary Profile Section */}
+          {/* Revolutionary Profile Section with Profile Picture */}
           <div className="flex-1 flex justify-center lg:justify-end animate-fade-in delay-1200">
             <div className="relative">
               {/* Main Profile Container with Advanced Glass Effect */}
@@ -154,18 +154,15 @@ const Hero = () => {
                 <div className="absolute inset-0 rounded-3xl bg-gradient-to-br from-white/30 to-white/5 dark:from-gray-800/30 dark:to-gray-900/5 backdrop-blur-2xl border border-white/30 dark:border-gray-700/40 shadow-2xl"></div>
                 <div className="absolute inset-2 rounded-3xl bg-gradient-to-br from-white/20 to-transparent dark:from-gray-800/20 backdrop-blur-xl border border-white/20 dark:border-gray-700/30"></div>
                 
-                {/* Central Content with Glow */}
-                <div className="absolute inset-4 rounded-3xl bg-gradient-to-br from-blue-500/10 to-purple-500/10 flex items-center justify-center relative overflow-hidden">
-                  <div className="text-7xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent relative z-10 hover:scale-110 transition-transform duration-300">
-                    UD
-                  </div>
-                  
-                  {/* Animated Background Pattern */}
-                  <div className="absolute inset-0 opacity-20">
-                    <div className="absolute top-1/4 left-1/4 w-8 h-8 border border-blue-400/40 rounded-full animate-pulse"></div>
-                    <div className="absolute bottom-1/4 right-1/4 w-6 h-6 border border-purple-400/40 rotate-45 animate-pulse delay-1000"></div>
-                    <div className="absolute top-3/4 left-1/2 w-4 h-4 bg-teal-400/40 rounded-full animate-bounce delay-500"></div>
-                  </div>
+                {/* Profile Picture with Circular Mask */}
+                <div className="absolute inset-4 rounded-3xl overflow-hidden">
+                  <img 
+                    src="https://i.postimg.cc/wv9JGs6J/IMG-4796.jpg" 
+                    alt="Uttam Dhameshiya" 
+                    className="w-full h-full object-cover rounded-3xl hover:scale-110 transition-transform duration-500"
+                  />
+                  {/* Overlay gradient for better text readability */}
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent rounded-3xl"></div>
                 </div>
                 
                 {/* Enhanced Floating Badges with Glow */}
